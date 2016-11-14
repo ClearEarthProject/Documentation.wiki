@@ -1,6 +1,6 @@
 Welcome to the ClearEarth project
 
-# Objectives of the **ClearEarth **project:
+# Objectives of the **ClearEarth** project:
 
 * Bring semantic technologies from the biomedical field into the earth-surface earth, ice and life sciences. Biomedicine is very advanced in building large, deep semantic resources using annotation assistant, Natural Language Processing (NLP) and Machine Learning (ML) techniques.
 
